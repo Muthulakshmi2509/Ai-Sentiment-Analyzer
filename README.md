@@ -3,7 +3,7 @@
 Detects positive or negative tone in text with confidence scores and highlighted keywords, using a free pre-trained AI model in the browser.
 
 ## Live Demo
-https://muthulakshmi2509.github.io/ai-sentiment-analyzer/
+https://muthulakshmi2509.github.io/Ai-Sentiment-Analyzer/
 
 ## Features
 - Analyze any English sentence for **Positive** or **Negative** sentiment
